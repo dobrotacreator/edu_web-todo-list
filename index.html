@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Умный список задач</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <h1>📝 Мой Умный Список</h1>
+    </header>
+
+    <main class="container">
+      <section class="add-task">
+        <form id="taskForm" class="task-form">
+          <input
+            type="text"
+            id="taskInput"
+            class="task-input"
+            placeholder="Введите новую задачу..."
+            aria-label="Новая задача"
+          />
+          <button type="submit" class="btn add-btn">➕ Добавить</button>
+        </form>
+      </section>
+
+      <section class="tasks">
+        <ul id="taskList" class="task-list"></ul>
+        <div id="loading" class="loading" hidden>
+          <div class="spinner"></div>
+          <p>Загружаем задачи...</p>
+        </div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
